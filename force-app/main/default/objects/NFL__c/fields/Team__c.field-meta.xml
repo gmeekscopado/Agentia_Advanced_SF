@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Team__c</fullName>
+    <label>Team</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Arizona Cardinals</fullName>
+                <default>false</default>
+                <label>Arizona Cardinals</label>
+            </value>
+            <value>
+                <fullName>Atlanta Falcons</fullName>
+                <default>false</default>
+                <label>Atlanta Falcons</label>
+            </value>
+            <value>
+                <fullName>Baltimore Ravens</fullName>
+                <default>false</default>
+                <label>Baltimore Ravens</label>
+            </value>
+            <value>
+                <fullName>Buffalo Bills</fullName>
+                <default>false</default>
+                <label>Buffalo Bills</label>
+            </value>
+            <value>
+                <fullName>Carolina Panthers</fullName>
+                <default>false</default>
+                <label>Carolina Panthers</label>
+            </value>
+            <value>
+                <fullName>Chicago Bears</fullName>
+                <default>false</default>
+                <label>Chicago Bears</label>
+            </value>
+            <value>
+                <fullName>Cincinnati Bengals</fullName>
+                <default>false</default>
+                <label>Cincinnati Bengals</label>
+            </value>
+            <value>
+                <fullName>Cleveland Browns</fullName>
+                <default>false</default>
+                <label>Cleveland Browns</label>
+            </value>
+            <value>
+                <fullName>Dallas Cowboys</fullName>
+                <default>false</default>
+                <label>Dallas Cowboys</label>
+            </value>
+            <value>
+                <fullName>Denver Broncos</fullName>
+                <default>false</default>
+                <label>Denver Broncos</label>
+            </value>
+            <value>
+                <fullName>Detroit Lions</fullName>
+                <default>false</default>
+                <label>Detroit Lions</label>
+            </value>
+            <value>
+                <fullName>Green Bay Packers</fullName>
+                <default>false</default>
+                <label>Green Bay Packers</label>
+            </value>
+            <value>
+                <fullName>Houston Texans</fullName>
+                <default>false</default>
+                <label>Houston Texans</label>
+            </value>
+            <value>
+                <fullName>Indianapolis Colts</fullName>
+                <default>false</default>
+                <label>Indianapolis Colts</label>
+            </value>
+            <value>
+                <fullName>Jacksonville Jaguars</fullName>
+                <default>false</default>
+                <label>Jacksonville Jaguars</label>
+            </value>
+            <value>
+                <fullName>Kansas City Chiefs</fullName>
+                <default>false</default>
+                <label>Kansas City Chiefs</label>
+            </value>
+            <value>
+                <fullName>Las Vegas Raiders</fullName>
+                <default>false</default>
+                <label>Las Vegas Raiders</label>
+            </value>
+            <value>
+                <fullName>Los Angeles Chargers</fullName>
+                <default>false</default>
+                <label>Los Angeles Chargers</label>
+            </value>
+            <value>
+                <fullName>Los Angeles Rams</fullName>
+                <default>false</default>
+                <label>Los Angeles Rams</label>
+            </value>
+            <value>
+                <fullName>Miami Dolphins</fullName>
+                <default>false</default>
+                <label>Miami Dolphins</label>
+            </value>
+            <value>
+                <fullName>Minnesota Vikings</fullName>
+                <default>false</default>
+                <label>Minnesota Vikings</label>
+            </value>
+            <value>
+                <fullName>New England Patriots</fullName>
+                <default>false</default>
+                <label>New England Patriots</label>
+            </value>
+            <value>
+                <fullName>New Orleans Saints</fullName>
+                <default>false</default>
+                <label>New Orleans Saints</label>
+            </value>
+            <value>
+                <fullName>New York Giants</fullName>
+                <default>false</default>
+                <label>New York Giants</label>
+            </value>
+            <value>
+                <fullName>New York Jets</fullName>
+                <default>false</default>
+                <label>New York Jets</label>
+            </value>
+            <value>
+                <fullName>Philadelphia Eagles</fullName>
+                <default>false</default>
+                <label>Philadelphia Eagles</label>
+            </value>
+            <value>
+                <fullName>Pittsburgh Steelers</fullName>
+                <default>false</default>
+                <label>Pittsburgh Steelers</label>
+            </value>
+            <value>
+                <fullName>San Francisco 49ers</fullName>
+                <default>false</default>
+                <label>San Francisco 49ers</label>
+            </value>
+            <value>
+                <fullName>Seattle Seahawks</fullName>
+                <default>false</default>
+                <label>Seattle Seahawks</label>
+            </value>
+            <value>
+                <fullName>Tampa Bay Buccaneers</fullName>
+                <default>false</default>
+                <label>Tampa Bay Buccaneers</label>
+            </value>
+            <value>
+                <fullName>Tennessee Titans</fullName>
+                <default>false</default>
+                <label>Tennessee Titans</label>
+            </value>
+            <value>
+                <fullName>Washington Commanders</fullName>
+                <default>false</default>
+                <label>Washington Commanders</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

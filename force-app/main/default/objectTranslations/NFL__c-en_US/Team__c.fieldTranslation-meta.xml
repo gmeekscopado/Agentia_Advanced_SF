@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Team --></label>
+    <name>Team__c</name>
+    <picklistValues>
+        <masterLabel>Arizona Cardinals</masterLabel>
+        <translation><!-- Arizona Cardinals --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Atlanta Falcons</masterLabel>
+        <translation><!-- Atlanta Falcons --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Baltimore Ravens</masterLabel>
+        <translation><!-- Baltimore Ravens --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Buffalo Bills</masterLabel>
+        <translation><!-- Buffalo Bills --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Carolina Panthers</masterLabel>
+        <translation><!-- Carolina Panthers --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chicago Bears</masterLabel>
+        <translation><!-- Chicago Bears --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cincinnati Bengals</masterLabel>
+        <translation><!-- Cincinnati Bengals --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cleveland Browns</masterLabel>
+        <translation><!-- Cleveland Browns --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dallas Cowboys</masterLabel>
+        <translation><!-- Dallas Cowboys --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Denver Broncos</masterLabel>
+        <translation><!-- Denver Broncos --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Detroit Lions</masterLabel>
+        <translation><!-- Detroit Lions --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Green Bay Packers</masterLabel>
+        <translation><!-- Green Bay Packers --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Houston Texans</masterLabel>
+        <translation><!-- Houston Texans --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Indianapolis Colts</masterLabel>
+        <translation><!-- Indianapolis Colts --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jacksonville Jaguars</masterLabel>
+        <translation><!-- Jacksonville Jaguars --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kansas City Chiefs</masterLabel>
+        <translation><!-- Kansas City Chiefs --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Las Vegas Raiders</masterLabel>
+        <translation><!-- Las Vegas Raiders --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Los Angeles Chargers</masterLabel>
+        <translation><!-- Los Angeles Chargers --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Los Angeles Rams</masterLabel>
+        <translation><!-- Los Angeles Rams --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Miami Dolphins</masterLabel>
+        <translation><!-- Miami Dolphins --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Minnesota Vikings</masterLabel>
+        <translation><!-- Minnesota Vikings --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New England Patriots</masterLabel>
+        <translation><!-- New England Patriots --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Orleans Saints</masterLabel>
+        <translation><!-- New Orleans Saints --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New York Giants</masterLabel>
+        <translation><!-- New York Giants --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New York Jets</masterLabel>
+        <translation><!-- New York Jets --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Philadelphia Eagles</masterLabel>
+        <translation><!-- Philadelphia Eagles --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pittsburgh Steelers</masterLabel>
+        <translation><!-- Pittsburgh Steelers --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>San Francisco 49ers</masterLabel>
+        <translation><!-- San Francisco 49ers --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Seattle Seahawks</masterLabel>
+        <translation><!-- Seattle Seahawks --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tampa Bay Buccaneers</masterLabel>
+        <translation><!-- Tampa Bay Buccaneers --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tennessee Titans</masterLabel>
+        <translation><!-- Tennessee Titans --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Washington Commanders</masterLabel>
+        <translation><!-- Washington Commanders --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

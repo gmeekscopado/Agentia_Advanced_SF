@@ -3217,6 +3217,16 @@
         <readable>false</readable>
     </fieldPermissions>
     <fieldPermissions>
+        <editable>true</editable>
+        <field>NFL__c.Team_Founded__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>NFL__c.Team__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
         <editable>false</editable>
         <field>OmniDataPack.ActionType</field>
         <readable>false</readable>
@@ -5460,6 +5470,9 @@
     </layoutAssignments>
     <layoutAssignments>
         <layout>LocationGroupAssignment-Location Group Assignment Layout</layout>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>NFL__c-NFL Layout</layout>
     </layoutAssignments>
     <layoutAssignments>
         <layout>Provider__c-Provider Layout</layout>
