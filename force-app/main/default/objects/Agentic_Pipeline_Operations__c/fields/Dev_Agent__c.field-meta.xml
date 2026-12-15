@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Dev_Agent__c</fullName>
+    <label>Dev Agent</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Claude</fullName>
+                <default>false</default>
+                <label>Claude</label>
+            </value>
+            <value>
+                <fullName>ChatGPT</fullName>
+                <default>false</default>
+                <label>ChatGPT</label>
+            </value>
+            <value>
+                <fullName>Gemini</fullName>
+                <default>false</default>
+                <label>Gemini</label>
+            </value>
+            <value>
+                <fullName>Grok</fullName>
+                <default>false</default>
+                <label>Grok</label>
+            </value>
+            <value>
+                <fullName>Copilot</fullName>
+                <default>false</default>
+                <label>Copilot</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
