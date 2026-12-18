@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Renewal_Outcome_Required_On_Close</fullName>
+    <active>true</active>
+    <description>Requires Renewal Outcome before closing a Membership Renewal opportunity.</description>
+    <errorConditionFormula>AND(
+  RecordType.DeveloperName = &quot;Membership_Renewal&quot;,
+  IsClosed = TRUE,
+  ISPICKVAL(Renewal_Outcome__c, &quot;&quot;)
+)</errorConditionFormula>
+    <errorDisplayField>Renewal_Outcome__c</errorDisplayField>
+    <errorMessage>Select a Renewal Outcome before closing this renewal.</errorMessage>
+</ValidationRule>
