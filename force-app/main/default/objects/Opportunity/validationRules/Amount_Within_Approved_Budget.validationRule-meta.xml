@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Amount_Within_Approved_Budget</fullName>
+    <active>true</active>
+    <description>Blocks Closed Won when Approved Budget is blank or lower than Amount.</description>
+    <errorConditionFormula>AND(ISPICKVAL(StageName, &quot;Closed Won&quot;), OR(ISBLANK(Approved_Budget__c), Amount &gt; Approved_Budget__c))</errorConditionFormula>
+    <errorMessage>To close this deal, enter the Vendor Approved Budget. Amount cannot be higher than that budget.</errorMessage>
+</ValidationRule>
