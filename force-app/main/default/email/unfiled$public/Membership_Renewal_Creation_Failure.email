@@ -1,0 +1,7 @@
+The scheduled Membership Renewal Opportunity Creation flow encountered a fault while creating a renewal Opportunity.
+
+Account Id: {!Account.Id}
+Account Name: {!Account.Name}
+Membership End Date: {!Account.Membership_End_Date__c}
+
+Please review the Flow fault details in Setup, remediate, and re-run if needed.
